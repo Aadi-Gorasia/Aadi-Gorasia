@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="330" viewBox="0 0 960 330" role="img" aria-labelledby="title desc">
+<title id="title">SOX engine benchmark</title><desc id="desc">On a symmetric opening, the search visited 1,492 nodes without symmetry reduction and 376 with it, at identical depth and score.</desc>
+<rect width="960" height="330" rx="22" fill="#101a2c"/>
+<path d="M0 16h960" stroke="#65e0c5" stroke-width="2" opacity=".55"/>
+<g font-family="system-ui, sans-serif">
+<text x="42" y="59" fill="#65e0c5" font-size="16" font-weight="700" letter-spacing="3">SOX / ENGINE BENCHMARK</text>
+<text x="42" y="111" fill="#f5f8ff" font-size="39" font-weight="700">One position, fewer searches</text>
+<text x="42" y="158" fill="#d2dced" font-size="20">Without symmetry reduction</text>
+<rect x="42" y="172" width="680" height="19" rx="9.5" fill="#7187a8"/>
+<text x="739" y="189" fill="#f5f8ff" font-size="25" font-weight="700">1,492 nodes</text>
+<text x="42" y="228" fill="#d2dced" font-size="20">With symmetry reduction</text>
+<rect x="42" y="242" width="171.37" height="19" rx="9.5" fill="#65e0c5"/>
+<text x="230" y="259" fill="#f5f8ff" font-size="25" font-weight="700">376 nodes</text>
+<text x="42" y="301" fill="#b3c2da" font-size="17">One symmetric opening fixture · Identical search depth and score</text>
+</g></svg>
