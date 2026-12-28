@@ -1,4 +1,14 @@
+<div align="center">
+
 # Aadi Gorasia
+
+**Software · Mechanical engineering · Writing**
+
+Pune, India
+
+[Portfolio](https://aadigorasia.vercel.app/) · [Play SOX](https://soxc.vercel.app/) · [Paler Ecrite](https://palerecrite.vercel.app/)
+
+</div>
 
 I’m a student in Pune, India, interested in building software, mechanical engineering and writing. The project that taught me the most is [SOX](https://github.com/Aadi-Gorasia/SOX), a game I started building in August 2025. I’m still working on it.
 
@@ -19,6 +29,27 @@ The result is a playable beta with rated and private matches, chat, tournaments,
 
 [Explore SOX](https://github.com/Aadi-Gorasia/SOX) · [See the full commit history](https://github.com/Aadi-Gorasia/SOX/commits/main/)
 
+### Inside a live match
+
+```mermaid
+flowchart LR
+    A["React client"] <-->|"Socket.IO"| B["Express / game service"]
+    B <-->|"Transactions"| C[("MongoDB")]
+    B -->|"Analysis tasks"| D["Search workers"]
+    D -->|"Evaluations"| B
+```
+
+The server owns match state and clocks. When a player reconnects, the client waits for fresh state before accepting another move. Search workers handle bounded analysis, and reviews distinguish estimated evaluations from proven outcomes.
+
+<details>
+<summary>Selected engineering decisions</summary>
+
+- [Persistent multiplayer state](https://github.com/Aadi-Gorasia/SOX/commit/b0e09e1ef2399938cbea406772ae00b3c420273b) — transactional result settlement and recovery tests.
+- [Interface redesign](https://github.com/Aadi-Gorasia/SOX/commit/24cb4315cde55e4d750e24919f839fdf19e9899a) — consistent navigation and game-focused layouts.
+- [Session recovery](https://github.com/Aadi-Gorasia/SOX/commit/f988b57c7755a49e7bcd241173fe427e52dcc369) — session hardening and offline review recovery.
+
+</details>
+
 ## Other work
 
 ### [JEE Study Hub](https://github.com/Aadi-Gorasia/JEEStudyHub)
@@ -37,11 +68,24 @@ My own React and Vite site, where I keep longer project notes and experiment wit
 
 A Python and Pygame visualizer of A* search. It draws the explored cells and the resulting path so I can see how the algorithm makes progress.
 
+### How Study Hub fits together
+
+```mermaid
+flowchart LR
+    A["Telegram coursework"] --> C["Source index"]
+    B["Module PDFs"] --> C
+    C --> D["Daily planner"]
+    D --> E["Practice packets"]
+    E --> F["Review and reports"]
+```
+
+The workflow keeps source references with questions so I can trace a packet back to its material. I moved from the earlier agent to Study Hub as indexing, verification and reporting became more important.
+
 ## Beyond coding
 
 I’m also interested in mechanical design and CAD, including my [AERODECK project notes](https://aadigorasia.vercel.app/#/projects/aerodeck). I write poetry at [Paler Ecrite](https://palerecrite.vercel.app/). Both give me ways to explore ideas beyond the projects here.
 
-For more context, visit my [portfolio](https://aadigorasia.vercel.app/).
+
 
 ## Links
 
