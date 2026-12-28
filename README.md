@@ -2,8 +2,6 @@
 
 I’m a student in Pune, India, interested in building software, mechanical engineering and writing. The project that taught me the most is [SOX](https://github.com/Aadi-Gorasia/SOX), a game I started building in August 2025. I’m still working on it.
 
-[Portfolio](https://aadigorasia.vercel.app/) · [Play SOX](https://soxc.vercel.app/) · [Poetry](https://palerecrite.vercel.app/)
-
 ## SOX — my first real full-stack project
 
 SOX began with Ultimate Tic-Tac-Toe, a game I played with friends at school. I wanted to make a place where we could play it online. The [first full-stack commit](https://github.com/Aadi-Gorasia/SOX/commit/52b1607aaa4f89fb836dbd38da0f3111a443f0ee) dates to 3 August 2025. I built the client in React and connected it to a Node.js, Express and Socket.IO server with MongoDB for persistent data.
@@ -41,6 +39,12 @@ A Python and Pygame visualizer of A* search. It draws the explored cells and the
 
 ## Beyond coding
 
-I’m also interested in mechanical design and CAD, including my [AERODECK project notes](https://aadigorasia.vercel.app/#/projects/aerodeck). I write poetry at [Pale Recrite](https://palerecrite.vercel.app/). Both give me ways to explore ideas beyond the projects here.
+I’m also interested in mechanical design and CAD, including my [AERODECK project notes](https://aadigorasia.vercel.app/#/projects/aerodeck). I write poetry at [Paler Ecrite](https://palerecrite.vercel.app/). Both give me ways to explore ideas beyond the projects here.
 
 For more context, visit my [portfolio](https://aadigorasia.vercel.app/).
+
+## Links
+
+- [Portfolio](https://aadigorasia.vercel.app/) — project notes, writing and more about me
+- [Paler Ecrite](https://palerecrite.vercel.app/) — my poetry
+- [Play SOX](https://soxc.vercel.app/) — the live game
