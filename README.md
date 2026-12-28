@@ -12,6 +12,56 @@ Pune, India
 
 I’m a student in Pune, India, interested in building software, mechanical engineering and writing. The project that taught me the most is [SOX](https://github.com/Aadi-Gorasia/SOX), a game I started building in August 2025. I’m still working on it.
 
+## SOX engineering notebook
+
+A small look at the decisions behind the game, with a reproducible benchmark and a routing puzzle.
+
+### What symmetry buys
+
+In one symmetric opening fixture, the engine documentation reports the same depth and score with fewer searched nodes when symmetry reduction is enabled.
+
+| Search | Nodes |
+| --- | ---: |
+| Without symmetry reduction | 1,492 |
+| With symmetry reduction | 376 |
+
+That is about **75% fewer nodes in this fixture**. It does not establish a general speedup or playing-strength rating. [Benchmark notes and reproduction instructions](https://github.com/Aadi-Gorasia/SOX/blob/main/server/engine/README.md#verification)
+
+<details>
+<summary>Try a routing puzzle</summary>
+
+In Ultimate Tic-Tac-Toe, your chosen cell sends the opponent to the corresponding sector. Suppose you play in the bottom-left cell of a sector, and the bottom-left sector is already won.
+
+**Where may your opponent play?**
+
+<details>
+<summary>Reveal the answer</summary>
+
+In any unfinished sector. A completed destination releases the forced-board constraint. The legal cells within the chosen sector still apply.
+
+[Read the engine’s routing rules](https://github.com/Aadi-Gorasia/SOX/blob/main/server/engine/README.md)
+
+</details>
+</details>
+
+<details>
+<summary>How a move is encoded</summary>
+
+The engine uses a flattened index. With zero-based sector and cell indices, a move is `sector * 9 + cell`. This small Python example reverses the encoding.
+
+```python
+def decode_move(move: int) -> tuple[int, int]:
+    if not 0 <= move < 81:
+        raise ValueError("Move must be between 0 and 80")
+    return divmod(move, 9)
+
+assert decode_move(38) == (4, 2)
+```
+
+The index identifies a square. The game state must still establish whether that square is legal.
+
+</details>
+
 ## SOX — my first real full-stack project
 
 SOX began with Ultimate Tic-Tac-Toe, a game I played with friends at school. I wanted to make a place where we could play it online. The [first full-stack commit](https://github.com/Aadi-Gorasia/SOX/commit/52b1607aaa4f89fb836dbd38da0f3111a443f0ee) dates to 3 August 2025. I built the client in React and connected it to a Node.js, Express and Socket.IO server with MongoDB for persistent data.
