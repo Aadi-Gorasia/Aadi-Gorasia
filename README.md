@@ -1,24 +1,33 @@
 # Aadi Gorasia
 
-### Real-time games, search algorithms, and tools I use to study
+I’m a student in Pune, India, interested in computer science, mechanical engineering and writing. I like building systems around questions I run into in everyday life, then checking where those systems fall short.
 
-I started SOX to put a game I played with school friends online. It turned into a project about how to search a board efficiently, how to recover a match after a dropped connection, and how to explain a computer opponent’s moves to a player.
+[Portfolio](https://aadigorasia.vercel.app/) · [Play SOX](https://soxc.vercel.app/) · [Poetry](https://palerecrite.vercel.app/)
 
-[Play SOX](https://soxc.vercel.app/) · [Portfolio](https://aadigorasia.vercel.app/) · [Poetry](https://palerecrite.vercel.app/)
+## Selected work
 
-## SOX | From school game to multiplayer system
+### [SOX](https://github.com/Aadi-Gorasia/SOX)
 
-[![SOX benchmark on one symmetric opening: 1,492 nodes without symmetry reduction and 376 with it, at identical depth and score.](./assets/sox-search.svg)](https://github.com/Aadi-Gorasia/SOX/blob/main/server/engine/README.md#verification)
+A real-time Ultimate Tic-Tac-Toe arena inspired by a game I played with friends at school. It includes multiplayer matches, puzzles and move-by-move reviews.
 
-- **Search.** The engine skips rotated and reflected alternatives when they lead to equivalent positions at the root. In one opening fixture, it examined about 75% fewer nodes at the same search depth and score.
-- **Match recovery.** A player can reconnect to a live match while the same server process is running. The match can still be lost if the backend restarts. That boundary is documented in the repo.
-- **Move review.** The review shows the engine’s best line, search depth, and proof status so a player can see how much the engine established about a position.
+The [search engine](https://github.com/Aadi-Gorasia/SOX/blob/main/server/engine/README.md) uses iterative deepening, alpha-beta pruning and symmetry reduction. Its verification covers 16 seeded small endgames against exhaustive search. Reviews expose the search depth and proof status so players can distinguish a proven result from a bounded search.
 
-[Source code](https://github.com/Aadi-Gorasia/SOX) · [Engine notes](https://github.com/Aadi-Gorasia/SOX/blob/main/server/engine/README.md) · [Verification and release limits](https://github.com/Aadi-Gorasia/SOX#verification-and-release-limits)
+### [JEE Study Hub](https://github.com/Aadi-Gorasia/JEEStudyHub)
 
-## Other projects
+A local study workspace that brings Telegram coursework, module PDFs, test notices and review into one workflow. It indexes source pages, plans daily practice and keeps question references alongside the generated packets.
 
-| Project | Design decision |
-| --- | --- |
-| **[JEEPrepAgent](https://github.com/Aadi-Gorasia/JEEPrepAgent)** | I wanted one practice PDF for the day. The Python workflow builds it from coursework and uses Ollama on my Mac. In a pilot, the workflow withheld a grading verdict when it couldn’t verify where the worksheet questions began and ended. |
-| **[A* Pathfinding Visualizer](https://github.com/Aadi-Gorasia/PathFindingAlgorithm)** | The Pygame visualizer draws the cells A* explores separately from the final route, so you can see the search as well as its result. |
+I built [JEEPrepAgent](https://github.com/Aadi-Gorasia/JEEPrepAgent) first. I archived it after the packet generator grew into a larger indexing, verification and reporting workflow. Study Hub is the successor.
+
+### [SOX Engine](https://github.com/Aadi-Gorasia/SOX-Engine)
+
+A separate Ultimate Tic-Tac-Toe engine experiment with a C++ search core and Python interfaces. I used it to explore board representation and search independently of the multiplayer application.
+
+### [A* Pathfinding Visualizer](https://github.com/Aadi-Gorasia/PathFindingAlgorithm)
+
+A small Pygame visualizer that shows the cells A* explores as well as the final route through a maze.
+
+## Beyond the screen
+
+I’ve also explored mechanical assemblies in [AERODECK](https://aadigorasia.vercel.app/#/projects/aerodeck) and written about a [soldering experiment](https://aadigorasia.vercel.app/#/blog/gestureControlCar). My poetry is collected at [Pale Recrite](https://palerecrite.vercel.app/).
+
+The [portfolio](https://aadigorasia.vercel.app/) has the longer project notes, including the decisions and limitations behind the work.
